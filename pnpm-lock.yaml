@@ -186,8 +186,8 @@ importers:
         specifier: ^2.3.2
         version: 2.3.5
       '@rsbuild/plugin-vue2':
-        specifier: ^1.2.1
-        version: 1.2.1(@rsbuild/core@2.3.5)(css-loader@7.1.2(webpack@5.112.2(postcss@8.4.38)))(postcss@8.4.38)(prettier@3.10.1)
+        specifier: ^1.2.2
+        version: 1.2.2(@rsbuild/core@2.3.5)(css-loader@7.1.2(webpack@5.112.2(postcss@8.4.38)))(postcss@8.4.38)(prettier@3.10.1)
       '@rstackjs/test-utils':
         specifier: ^1.0.0
         version: 1.0.0
@@ -414,8 +414,8 @@ packages:
       '@rsbuild/core':
         optional: true
 
-  '@rsbuild/plugin-vue2@1.2.1':
-    resolution: {integrity: sha512-wfpdy8PXgKRbixeiE59qdutro10DyqE60R1/wZYRYIlWyiSUFXla6ropFwXEBjN9kKYfzkYMzgDNjKikxeKRpw==}
+  '@rsbuild/plugin-vue2@1.2.2':
+    resolution: {integrity: sha512-ol+LFAGDg1kpzvpMec6pqiGAe9b4vOwrLv64RMAgL4OXlHXNT0Xw2R/gNRj9xCvB4E4jpn5LsiALbCSyU0hXpw==}
     peerDependencies:
       '@rsbuild/core': ^1.0.0 || ^2.0.0
     peerDependenciesMeta:
@@ -2090,7 +2090,7 @@ snapshots:
       - supports-color
       - webpack
 
-  '@rsbuild/plugin-vue2@1.2.1(@rsbuild/core@2.3.5)(css-loader@7.1.2(webpack@5.112.2(postcss@8.4.38)))(postcss@8.4.38)(prettier@3.10.1)':
+  '@rsbuild/plugin-vue2@1.2.2(@rsbuild/core@2.3.5)(css-loader@7.1.2(webpack@5.112.2(postcss@8.4.38)))(postcss@8.4.38)(prettier@3.10.1)':
     dependencies:
       vue-loader: 15.11.1(css-loader@7.1.2(webpack@5.112.2(postcss@8.4.38)))(prettier@3.10.1)(webpack@5.112.2(postcss@8.4.38))
       webpack: 5.112.2(postcss@8.4.38)
